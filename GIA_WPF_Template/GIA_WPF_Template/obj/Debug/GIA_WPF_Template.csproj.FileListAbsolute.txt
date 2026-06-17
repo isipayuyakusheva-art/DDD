@@ -1,0 +1,15 @@
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\bin\Debug\Resources\picture.png
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\bin\Debug\Resources\Icon.png
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\bin\Debug\GIA_WPF_Template.exe.config
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\bin\Debug\GIA_WPF_Template.exe
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\bin\Debug\GIA_WPF_Template.pdb
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template.csproj.AssemblyReference.cache
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\MainWindow.baml
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\MainWindow.g.cs
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\App.g.cs
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template_Content.g.cs
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template_MarkupCompile.cache
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template.g.resources
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template.csproj.CoreCompileInputs.cache
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template.exe
+C:\Users\denis\Desktop\GIA_WPF_Template\GIA_WPF_Template\obj\Debug\GIA_WPF_Template.pdb
